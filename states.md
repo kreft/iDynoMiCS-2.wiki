@@ -10,7 +10,8 @@ You can find a list of these hashtag statenames bellow, notice that this list is
 subject to change while iDynoMiCS is in development.
 
 # hashtag statenames
-
+| name | description |
+| --- | --- |
 | #body | the body object of an agent |
 | #boundingSides | the side lengths of an objects bounding box (x,y,z) |
 | #boundingLower | the 'lower' corner of the bounding box (x,y,z always smallest
