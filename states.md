@@ -12,8 +12,14 @@ new state starting with the hashtag (#). You can find a list of these hashtag
 statenames bellow, notice that this list is subject to change while iDynoMiCS is 
 in development.
 
+## capitalization 
+Write the first letters of words in state names with a capital letter with
+exception of the first word ( stateNamesLikeThis ). similar to public variables
+in iDynoMiCS code.
+
 ### rules
-1. only #state 
+1. Only use #stateName for predefined hashtag states.
+2. Write in camelback notation starting with a lowercase letter (stateName).
 
 ## hashtag statenames
 | name | description |
