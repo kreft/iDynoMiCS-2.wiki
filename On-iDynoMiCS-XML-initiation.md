@@ -57,6 +57,7 @@ For object creation implement the [Instantiatable](#instantiatable) interface, m
 
 - Does my class actually implement the Settable and Instantiatable interface?
 - Are all of my parameters handled by the setModule and getModule methods?
+- Is my Class available in the ClassRef reference library?
 - Make sure that your instantiate method can handle *null* xml input as this is the default for object creation trough the gui. The XmlHanlder.obtainAttribute is there to simplify this process as it will look for the attribute in the received XML element and will ask the user for input if nothing is found (this is also an efficient way of handling broken or incomplete protocol files).
 - Do the xml output contain all variable/settable information and am I able to restart from the model output?
 
