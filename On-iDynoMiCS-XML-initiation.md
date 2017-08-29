@@ -49,6 +49,11 @@ Implement the [Instantiatable](#instantiatable) interface, make sure to have an 
 
 ## check-list
 
+- Does my class actually implement the Settable and Instantiatable interface?
+- Are all of my parameters handled by the setModule and getModule methods?
+- Make sure that you instantiate method can handle *null* xml input as this is the default for object creation trough the gui. The XmlHanlder.obtainAttribute is there to simplify this process as it will look for the attribute in the received XML element and will ask the user for input if nothing is found (this is also an efficient way of handling broken or incomplete protocol files).
+- Doe the xml output contain all variable/settable information and am I able to restart from the model output?
+
 # What is the purpose of..
 
 ## Initiation (instantiatable):
