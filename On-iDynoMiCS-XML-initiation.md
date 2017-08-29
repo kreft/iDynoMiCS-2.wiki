@@ -45,13 +45,19 @@ Implement the [Instantiatable](#instantiatable) interface, make sure to have an 
 
 ## output my object to xml
 
+Implement the [Settable](#settable) interface, make sure all of your parameters handled by the setModule and getModule methods. Make sure that the parent settable includes "modelNode.add(myObject.getModule())" in it's getModule method.
+
 ## edit my object in the gui
+
+Implement the [Settable](#settable) interface, make sure all of your parameters handled by the setModule and getModule methods. Make sure that the parent settable includes "modelNode.add(myObject.getModule())" in it's getModule method.
+
+For object creation implement the [Instantiatable](#instantiatable) interface, make sure to have an empty constructor and the method instantiate( Element, Settable ) implemented. Make sure the parent settable includes "modelNode.addChildSpec("MyClass",requirement) in it's getModule method. Make sure that your instantiate method can handle *null* xml input as this is the default for object creation trough the gui. The XmlHanlder.obtainAttribute is there to simplify this process as it will look for the attribute in the received XML element and will ask the user for input if nothing is found (This is the default for creation from the gui).
 
 ## check-list
 
 - Does my class actually implement the Settable and Instantiatable interface?
 - Are all of my parameters handled by the setModule and getModule methods?
-- Make sure that you instantiate method can handle *null* xml input as this is the default for object creation trough the gui. The XmlHanlder.obtainAttribute is there to simplify this process as it will look for the attribute in the received XML element and will ask the user for input if nothing is found (this is also an efficient way of handling broken or incomplete protocol files).
+- Make sure that your instantiate method can handle *null* xml input as this is the default for object creation trough the gui. The XmlHanlder.obtainAttribute is there to simplify this process as it will look for the attribute in the received XML element and will ask the user for input if nothing is found (this is also an efficient way of handling broken or incomplete protocol files).
 - Do the xml output contain all variable/settable information and am I able to restart from the model output?
 
 # What is the purpose of..
