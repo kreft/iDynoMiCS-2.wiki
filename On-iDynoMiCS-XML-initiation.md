@@ -1,6 +1,7 @@
 ---
 title: "On iDynoMiCS XML initiation"
 author: "Bastiaan Cockx"
+output: html_document
 ---
 
 *This document provides a brief introduction on proper object initiation and output from and to xml files.*
@@ -288,6 +289,34 @@ Please do __not__ specify xml node naming anywhere else in iDynoMiCS.
 The ClassRef keeps references to any class that can be instantiated from a protocol file. One of the biggest perks of this reference library is that it allows for refactoring without having to update any assignments and thus all protocol files should continue to work.
 
 ### AspectRef
+
+The AspectRef contains the default naming convention used for aspects. This naming should be used by default and is what is used by the user in the protocol-file or gui. Even though you should always use the standard naming convention in your code note that it is still possible for the user to overwrite the naming.
+
+Because we want to facilitate full flexibility we need to handle aspect renameing appropriatly, we can do this by implementing the redirectable interface.
+
+When implementing the redirectable interface make sure to obtain and redirect any potential redirections as follows:
+
+```java
+this.redirect(xmlElem);
+```
+
+When the redirectable interface is implemented (and the previous line is included in the initiation method) the user can redirect aspect callss to aspects with different naming, if the apsect naming is stored in public fields of the class.
+
+```java
+public String MASS = AspectRef.agentMass;
+```
+
+Adding a simple fields attribute to the xml node will be sufficient for rederiction.
+
+```xml
+<object fields="MASS=alternative_mass_name,OTHER_PROPERTY=other_name">
+```
+
+Note that the default method to obtain an aspect remains as follows:
+
+```java
+aspectOwner.get(this.MASS);
+```
 
 ### ObjectRef
 
