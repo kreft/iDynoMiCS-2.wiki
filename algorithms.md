@@ -1,3 +1,3 @@
 #Algorithms
 
-[Differenctial equation solvers](Differential-Equation-solvers.md)
+[Differenctial equation solvers](Differential-Equation-solvers)
