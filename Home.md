@@ -1,3 +1,3 @@
-Welcome to the iDynoMiCS-2 wiki!
+# iDynoMiCS-2 wiki
 
-Learn about numerical solvers [here](Differential-Equation-solvers)
+This wiki is intended to give new users there [bearings](getting-starterd.md) and answer [common questions](faq.md). To documents the [structure](Structure.md) and [algorithms](algortihms.md) of iDynoMiCS 2 and to [guide](GuideForDevelopers.md) new developers.
