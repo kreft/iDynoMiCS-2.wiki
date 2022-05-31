@@ -1,3 +1,3 @@
 # iDynoMiCS-2 wiki
 
-This wiki is intended to give new users their [bearings](getting-starterd) and answer [common questions](faq). To documents the [structure](Structure) and [algorithms](algorithms) of iDynoMiCS 2 and to [guide](GuideForDevelopers) new developers.
+This wiki is intended to give new users [getting started](running) and help resolve common issues. By describing the simulation [structure](Structure) and document the use of individual components such as [AgentRelaxation](AgentRelaxation), we hope to guide our users with their use of this software. We also provide [guide](GuideForDevelopers) for developers to promote and establish good practices in software development.
