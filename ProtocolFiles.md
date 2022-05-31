@@ -50,7 +50,6 @@ Next up is the species library, or “speciesLib”. This contains information a
                         <constant name="mumax" value="1.0" />
                     </expression>
                     <stoichiometric component="mass" coefficient="1.0" />
-                    <stoichiometric component="eps" coefficient="0.1" />
                     <stoichiometric component="solute1" coefficient="-1.0" />
                 </reaction>
             </list>

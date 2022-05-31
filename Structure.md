@@ -28,10 +28,10 @@ Compartment shapes must be drawn from a list of pre-defined shapes; users are en
 | Line          | 1          | XMIN, XMAX                                                 | CartesianGrid                 |
 | Rectangle     | 2          | XMIN, XMAX, YMIN, YMAX                                     | CartesianGrid                 |
 | Cuboid        | 3          | XMIN, XMAX, YMIN, YMAX, ZMIN, ZMAX                         | CartesianGrid                 |
-| Radius        | 1          | (*RMIN*), RMAX                                             | SphericalGrid/CylindricalGrid |
-| Circle        | 2          | (*RMIN*), RMAX, (*THETAMIN, THETAMAX*)                     | SphericalGrid/CylindricalGrid |
-| Sphere        | 3          | (*RMIN*), RMAX, (*THETAMIN, THETAMAX*), (*PHIMIN, PHIMAX*) | SphericalGrid                 |
-| Cylinder      | 3          | (*RMIN*), RMAX, (*THETAMIN, THETAMAX*), ZMIN, ZMAX         | CylindricalGrid               |
+| <del>Radius </del>       | 1          | (*RMIN*), RMAX                                             | SphericalGrid/CylindricalGrid |
+| <del>Circle </del>       | 2          | (*RMIN*), RMAX, (*THETAMIN, THETAMAX*)                     | SphericalGrid/CylindricalGrid |
+| <del>Sphere </del>       | 3          | (*RMIN*), RMAX, (*THETAMIN, THETAMAX*), (*PHIMIN, PHIMAX*) | SphericalGrid                 |
+| <del>Cylinder </del>     | 3          | (*RMIN*), RMAX, (*THETAMIN, THETAMAX*), ZMIN, ZMAX         | CylindricalGrid               |
 
 **Table 1. Compartment shapes available.**
 
