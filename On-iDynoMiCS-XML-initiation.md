@@ -1,9 +1,3 @@
----
-title: "On iDynoMiCS XML initiation"
-author: "Bastiaan Cockx"
-output: html_document
----
-
 *This document provides a brief introduction on proper object initiation and output from and to xml files.*
 
 # Contents

@@ -7,6 +7,7 @@
 
 <H3> Protocol files </H3>
 
+* [Protocol file introduction](ProtocolFiles)
 * [Mechanical interactions](AgentRelaxation)
 
 <H3> Troubleshooting </H3>
