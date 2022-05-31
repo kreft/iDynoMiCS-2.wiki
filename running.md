@@ -2,7 +2,7 @@
 
 The latest version of iDynoMiCS 2 is available for download from [our github page](https://github.com/kreft/iDynoMiCS-2/releases). Make sure to read the included license file before you use this software.
 
-iDynoMiCS 2 can be used on modern Windows, macOS and Linux systems. Although iDynoMiCS does not need high system specification in order to run, we recommend that your system has at least 4GB of system memory and 1GB of available disk-space to run basic simulations. Large scale models may require more memory and/or disk-space in order to run properly.
+iDynoMiCS 2 can be used on modern Windows, macOS and Linux systems. Although iDynoMiCS does not need high system specifications in order to run, we recommend that your system has at least 4GB of system memory and 1GB of available disk-space to run basic simulations. Large scale models may require more memory and/or disk-space in order to run properly.
 
 In order to run iDynoMiCS 2, a java runtime environment (JRE) needs to be available on your machine. iDynoMiCS 2 is compatible with Java SE 8 (LTS) and newer. A java installer can be downloaded from the [Java.com](https://www.java.com/en/download/). You can always check what version of java is installed on your system by entering `java -version` into your terminal or command prompt.
 

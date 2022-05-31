@@ -10,7 +10,7 @@ https://www.tutorialspoint.com/xml/xml_quick_guide.htm
     <childNode> </childNode>
     <!-- Every node must be closed with it's tag surrounded by </ and > -->
     <childNode />
-    <!-- If a node has now child nodes, a node can be closed immediately by adding / before > -->
+    <!-- If a node has no child nodes, a node can be closed immediately by adding / before > -->
     <childNode attribute="value" next-attribute="other value" /> 
     <!-- A node may have one or multiple attributes -->
 </node >
@@ -50,7 +50,6 @@ Next up is the species library, or “speciesLib”. This contains information a
                         <constant name="mumax" value="1.0" />
                     </expression>
                     <stoichiometric component="mass" coefficient="1.0" />
-                    <stoichiometric component="eps" coefficient="0.1" />
                     <stoichiometric component="solute1" coefficient="-1.0" />
                 </reaction>
             </list>
