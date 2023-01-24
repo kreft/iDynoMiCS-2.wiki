@@ -13,4 +13,4 @@ For improved performance (optimal for multi-core machines with larger memory) th
 -XX:+UseG1GC
 ```
 
-Memory requirements depend on the complexity of the model, for a simple model roughly 8kB per agent is utilized.
+Memory requirements depend on the complexity of the model, for a simple model reserve roughly 8kB per agent.
