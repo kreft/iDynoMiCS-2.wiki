@@ -10,6 +10,7 @@ For example in a simulation with ammonia as a solute the following XML code can 
 ```
 
 Max charge has the value 1.0 here as ammonium (NH4+), the higher protonation state of ammonia, is positively charged. When a molecule's highest protonation state has a neutral charge the maxCharge attribute is not required. Remember that when you are working with bases it is always possible to convert pKb values into pKa values using: 
+
 `pKa = -log(Kw) - pKb = 14 - pKb`
 
 It is also possible to include acids or bases with a multitude of protonation states. In this case, the pKa values of the molecule can be provided as a vector:
