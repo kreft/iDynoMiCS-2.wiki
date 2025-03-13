@@ -14,7 +14,7 @@
 
 * [Using Eclipse](Eclipse-troubleshoot)
 * [Heap size errors](Java-run-configurations---resolving-heap-size-errors)
-* [Rendering issues](Rendering issues)
+* [Rendering issues](Rendering-issues)
 
 <H3> Developer guides </H3>
 
