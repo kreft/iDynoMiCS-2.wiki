@@ -9,6 +9,7 @@
 
 * [Protocol file introduction](ProtocolFiles)
 * [Mechanical interactions](AgentRelaxation)
+* [Reaction diffusion](Reaction-diffusion)
 
 <H3> Troubleshooting </H3>
 
