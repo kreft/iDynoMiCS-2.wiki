@@ -10,6 +10,7 @@
 * [Protocol file introduction](ProtocolFiles)
 * [Mechanical interactions](AgentRelaxation)
 * [Reaction diffusion](Reaction-diffusion)
+* [pH dynamics](pH-dynamics)
 
 <H3> Troubleshooting </H3>
 
