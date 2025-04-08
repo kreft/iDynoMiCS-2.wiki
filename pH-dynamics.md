@@ -32,4 +32,4 @@ When the pH solver is enabled by providing pKa values, it becomes possible to us
 
 When pH dynamics are included in a simulation, iDynoMiCS 2.0 will include additional output grids for the pH, as well as the **molar** concentrations of each of the protonation states (numbered from highest protonation state (0) to the lowest (n).
 
-_Please note that the pH solver may in some cases not be able to correctly resolve the exact pH. We are currently aware that in some cases involving negative pKa values (extremely acidic), the solver does not converge under default solver settings. It is therefore always advised to verify your results and check for solver/error messages. you can set the log level to EXPRESSIVE to receive additional output `<simulation log="EXPRESSIVE" />`_
+_Please note that the pH solver is new. Verifying your results and checking for solver/error messages is always advised. You can set the log level to EXPRESSIVE to receive additional output `<simulation log="EXPRESSIVE" />`_
