@@ -17,4 +17,4 @@ java --add-exports java.base/java.lang=ALL-UNNAMED --add-exports java.desktop/su
 pause
 ```
 
-If you do have your java instalment registered as windows environment variable you can run it by replacing the word ```java``` at the very start of script by the path to your java executable (for example ```"C:\jdk-25\bin\java.exe"```).
+If you don't have your java instalment registered as windows environment variable you can run it by replacing the word ```java``` at the very start of script by the path to your java executable (for example ```"C:\jdk-25\bin\java.exe"```).
