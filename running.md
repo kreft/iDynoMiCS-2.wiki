@@ -15,7 +15,7 @@ There are a few different options when it comes to running iDynoMiCS 2. By openi
 To run iDynoMiCS 2 from the terminal enter:
 `java -jar iDynoMiCS-2.jar`
 
-If you dom't have your java instalment registered as windows environment variable you can run it by replacing the word ```java``` at the very start of script by the path to your java executable (for example ```"C:\jdk-25\bin\java.exe"```).
+If you don't have your java instalment registered as windows environment variable you can run it by replacing the word ```java``` at the very start of script by the path to your java executable (for example ```"C:\jdk-25\bin\java.exe"```).
 
 An additional flag can be added behind this statement to change run mode:
 
